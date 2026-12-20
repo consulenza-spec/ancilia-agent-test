@@ -1,0 +1,13 @@
+{
+  "name": "ancilia-agent-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rea test repository for the Ancilia fix agent: a known vulnerable dependency, a build and a test.",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "lodash": "4.17.20"
+  }
+}
